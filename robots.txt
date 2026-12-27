@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grainzdi.github.io/yiran-refractories/sitemap.xml
